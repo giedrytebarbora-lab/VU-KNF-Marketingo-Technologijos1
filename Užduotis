@@ -1,0 +1,37 @@
+Bendri reikalavimai: 
+1.	Google Colab aplinkoje parašykite programą 
+2.	Programa turi turėti pagrindinį langą, (tekstinį meniu); 
+3.	Duomenys programoje saugomi masyvuose, o ilgalaikiam saugojimui naudojamas įrašymas į failus; 
+4.	Programa turi būti atspari nekorektiškam įvedimui (pvz.: jei meniu punkte vietoje skaičiaus įvedamas simbolis, programa išveda klaidos pranešimą ir tęsia darbą); 
+5.	Kur įmanoma (ir/ar reikalinga) turi būti naudojamos funkcijos (min 3 funkcijos); 
+6.	Programa (Vardas_Pavarde_K3.ipynb) į VMA turi būti įkelta iki 2025-12-08 23:59. Iki nurodyto laiko neįkėlus programos darbas bus vertinamas 0 balų. 
+7.	Programa turi būti pateikta su operacijų tekstiniu failu, kuriame būtų išsaugota bent 20  jau atliktų operacijų 
+Užduotis 
+ 
+Parašykite kino teatro bilietų pardavimo programą. Tarkime, kad kino teatre yra trys žiūrovų zonos su skirtingomis bilietų kainomis: 
+•	VIP zona – 15 Eur. už bilietą 
+•	Standartinė zona – 10 Eur. už bilietą 
+•	Ekonominė zona – 7 Eur. už bilietą 
+Klientas pirkdamas bilietus turi nurodyti  
+•	savo vardą; 
+•	pasirinktą seansą (pvz., „16:00“, „18:30“, „20:45“ – seansai saugomi masyve); • 	pasirinktą zoną (VIP / Standartinė / Ekonominė); • 	bilietų kiekį. 
+Seansų laikai ir zonos turi būti saugomi masyvuose. 
+Programa turi: 
+1.	Automatiškai apskaičiuoti užsakymo kainą pagal zoną ir bilietų skaičių. 
+2.	Parodyti užsakymo suvestinę (vardas, seansas, zona, bilietų kiekis, bendra suma) ir paklausti, ar klientas patvirtina užsakymą. Jei klientas patvirtina užsakymą užsakymo duomenis išsaugo operacijų sąraše (masyve); 
+Pastaba. Šioje programos versijoje nereikia tikrinti, ar seanse yra laisvų vietų – darome prielaidą, kad vietų kino teatre visuomet pakanka. 
+Kiekvienai įvykdytai operacijai turi būti išsaugota: 
+•	operacijos numeris; 
+•	kliento vardas; 
+•	seansas; 
+•	pasirinkta zona; 
+•	bilietų skaičius; 
+•	bendra sumokėta suma. 
+Visos operacijos turi būti saugomos masyvuose programos vykdymo metu ir rašomos į tekstinį failą ilgalaikiam saugojimui. 
+Pagrindinio meniu pavyzdys: 
+1.	[1] Pirkti bilietus o 	Paprašo kliento vardo; o 	Leidžia pasirinkti seansą iš sąrašo (pvz. 16:00, 18:30, 20:45); o 	Leidžia pasirinkti zoną ( VIP, Standartinė, Ekonominė); o 	Paprašo nurodyti, kiek bilietų norima įsigyti; 
+o 	Parodo užsakymo suvestinę ir paklausia „Patvirtinti? (t/n)“;  	Nepatvirtinus – grįžta į pagrindinį meniu. 
+2.	[2] Išvesti įvykdytų užsakymų sąrašą o 	Ekrane išveda visų užsakymų sąrašą (operacijos numeris, kliento vardas, seansas, zona, bilietų kiekis, bendra suma). 
+3.	[3] Statistinė ataskaita 
+Po šiuo punktu atidaromas antrinis meniu: o 	[1] Didžiausia užsakymo suma (Eur) o 	[2] Bendra gauta suma iš visų užsakymų (Eur) o 	[3] Vidutinė užsakymo suma (Eur) o 	[4] Populiariausia zona (pagal bilietų kiekį) o 	[5] Grįžti į pagrindinį meniu 
+4.	[4] Baigti programos darbą 
